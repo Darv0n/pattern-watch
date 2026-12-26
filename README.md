@@ -49,7 +49,7 @@ You need Python 3.10 or newer, and nothing else.
 python pattern_watch.py data/mine.jsonl     # show the patterns
 python score.py                             # show the scores
 python -m unittest                          # run the tests
-python make_blind.py qwen3.5:9b             # write a new blind set (needs Ollama)
+python make_blind.py qwen3.5:9b             # new blind set (needs Ollama)
 ```
 
 Built with Claude Code. There are no real messages or people in this repo.
