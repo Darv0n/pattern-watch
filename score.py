@@ -8,7 +8,7 @@ from collections import Counter
 
 from pattern_watch import ASK, HERE, load, rules, watch
 
-SETS = [("Written by me, with the tricks in mind", "mine"), ("Written by an open model that never saw the rules' code", "blind")]
+SETS = [("Written alongside the code, with the tricks in mind", "mine"), ("Written by an open model that never saw the code", "blind")]
 
 
 def score(name):
